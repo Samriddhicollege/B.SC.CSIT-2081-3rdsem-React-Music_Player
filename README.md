@@ -2,7 +2,7 @@
 
 A clean, modern, and premium music playlist manager and audio player application built with React, Vite, and vanilla CSS. This project focuses on high-end UI/UX inspired by Spotify and Apple Music, featuring actual audio playback, local storage persistence, and a responsive glassmorphic design.
 
-**🌐 Live Site:** [https://YOUR-FIREBASE-URL.web.app/](https://YOUR-FIREBASE-URL.web.app/) *(Replace with your actual Firebase URL)*
+**🌐 Live Site:** https://ojaswee-paudel.web.app/
 
 ---
 
