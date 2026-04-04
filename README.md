@@ -1,4 +1,4 @@
-# Beatra — Premium Music Player
+# Project Title: Beatra — Premium Music Player
 
 A clean, modern, and premium music playlist manager and audio player application built with React, Vite, and vanilla CSS. This project focuses on high-end UI/UX inspired by Spotify and Apple Music, featuring actual audio playback, local storage persistence, and a responsive glassmorphic design.
 
@@ -6,98 +6,137 @@ A clean, modern, and premium music playlist manager and audio player application
 
 ---
 
-## 🚀 Features
-
-- **Premium Interface**: A visually appealing black-and-white minimalist aesthetic with smooth animations and glassmorphism effects.
-- **Dark & Light Themes**: Seamlessly switch between a sleek dark mode and a clean light mode.
-- **Real Audio Playback**: Fully functional bottom player bar with play, pause, next/previous, progress seeking, and volume control using HTML5 Audio.
-- **Playlist Management (CRUD)**: Create (add new songs), Read (browse your library), Update (rename songs and toggle favorites), and Delete (remove from playlist) tracks.
-- **Data Persistence**: Your liked songs, custom added tracks, theme preference, and recently played history are all saved in the browser's Local Storage so you never lose them.
-- **Search & Filtering**: Lightning-fast, debounced search bar to find songs, artists, or albums instantly.
-- **Recently Played**: Automatically tracks and displays your history in a swipeable horizontal layout.
+## Student Information
+- **Name:** Ojaswee Paudel
+- **Roll Number:** 15
+- **Course / Program:** BSc Computer Science And Information Technology
+- **Semester / Year:** 3rd Semester / 2026
 
 ---
 
-## 🛠️ Technologies Used
-
-- **React**: Component-based UI rendering.
-- **Vite**: Ultra-fast frontend build tool.
-- **Vanilla CSS**: Custom styling, CSS variables, and modern layouts without reliance on external frameworks like Tailwind or Bootstrap.
-- **React Hooks**:
-  - `useState` for state management
-  - `useEffect` for syncing audio playback and theme handling
-  - `useRef` for direct manipulation of the HTML5 Audio element
-  - Custom `useLocalStorage` and `useDebounce` hooks
-- **HTML5 Audio API**: For seamless mp3 streaming and playback control.
+## Instructor Information
+- **Instructor Name:** Mr. Dipak Shrestha
+- **Course Title:** React Development / Full Stack Development
+- **College Name:** Samriddhi College
 
 ---
 
-## 🚀 Deployment
-
-This application is deployed using Firebase Hosting, providing fast and reliable global delivery.
+## Project Overview
+> This project is a premium, web-based Music Playlist Manager and Audio Player developed using React.
+> It allows users to browse a library of songs, play actual audio tracks, and manage their personal playlists.
+> Users can add new custom songs, toggle favorites, and scrub through tracks easily.
+> The system utilizes a modern glassmorphic black-and-white aesthetic.
+> The main goal is to demonstrate practical knowledge of React hooks, state management, and advanced UI/UX principles.
 
 ---
 
-## 📁 Folder Structure
+## Objectives
+- Build a highly responsive React application.
+- Implement real-world features (audio playback, playlist arrays, search filtering).
+- Understand component hierarchy and prop drilling.
+- Apply clean UI/UX design principles and CSS variables.
 
-```text
-src/
-├── components/   # Reusable UI components (SongCard, PlayerControls, etc.)
-├── data/         # Mock data and default royalty-free MP3 URLs
-├── hooks/        # Custom React hooks (useLocalStorage, useDebounce)
-├── App.jsx       # Root presentation component
-├── main.jsx      # Application entry point
-├── styles.css    # Global design system and component styles
-└── ...
+---
+
+## Technologies Used
+
+**Frontend**
+- React.js
+- HTML, Vanilla CSS, JavaScript
+
+**Other Tools & APIs**
+- Git & GitHub
+- Firebase Hosting (Deployment)
+- HTML5 Web Audio API (Media Playback)
+- Browser LocalStorage (Data Persistence)
+
+---
+
+## Key Features
+- Component-Based Architecture
+- State Management (`useState`, `useEffect`, `useRef`)
+- Responsive UI Design with Custom CSS
+- Dynamic Data Rendering (Mapping arrays of objects)
+- Real Audio Playback & Progress Tracking
+- Persistent Storage Across Page Reloads
+
+---
+
+## Screens / Modules
+- **Main Library View:** Displays all songs with dynamic search sorting.
+- **Sidebar Navigation:** Switch between Home, Liked Songs, and Recently Played.
+- **Player Controls:** Bottom bar managing volume, play state, and track progress.
+- **Add Song Modal:** Form to insert new items into the playlist dynamically.
+
+---
+
+## Installation & Setup
+```bash
+# Clone repository
+git clone https://github.com/Samriddhicollege/B.SC.CSIT-2081-3rdsem-React-Music_Player.git
+
+# Go to project folder
+cd music-app
+
+# Install dependencies
+npm install
+
+# Run frontend development server
+npm run dev
 ```
 
 ---
 
-## 🏁 Getting Started
-
-Follow these instructions to get a copy of the project up and running on your local machine.
-
-### Prerequisites
-
-You need to have Node.js and npm installed on your system.
-
-### Installation
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Samriddhicollege/B.SC.CSIT-2081-3rdsem-React-Music_Player.git
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd B.SC.CSIT-2081-3rdsem-React-Music_Player
-   ```
-   *(Or just `cd music-app` if cloning a specific folder).*
-
-3. Install the dependencies:
-   ```bash
-   npm install
-   ```
-
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-5. Open your browser and visit the local URL provided in your terminal (usually `http://localhost:5173`).
+## Project Structure
+```text
+/music-app
+│── src/
+│   ├── components/       # Reusable UI (PlayerControls, SongCard, etc.)
+│   ├── data/             # Dummy data and default music URLs
+│   ├── hooks/            # Custom hooks (useLocalStorage, useDebounce)
+│   ├── App.jsx           # Root presentation component
+│   ├── main.jsx          # React entry point
+│   └── styles.css        # Core styling and theme tokens
+│── index.html
+│── package.json
+└── README.md
+```
 
 ---
 
-## 🎮 How to Use
-
-1. **Browse Music**: Scroll through the default library or check out your "Recently Played" and "Liked Songs" from the sidebar.
-2. **Play Audio**: Click on any song card to start playback. Use the bottom control bar to pause, skip, scrub through the track, or adjust the volume.
-3. **Manage Library**: Click the "Add Song" button to inject custom songs into your playlist. Use the icons on individual song cards to like, rename, or delete them.
-4. **Search**: Use the top search bar to instantly filter the playlist by song name, artist, or album.
-5. **Toggle Theme**: Click the sun/moon icon in the top right corner to switch between light and dark modes.
+## GitHub & Live Demo
+- **GitHub Repository:** [https://github.com/Samriddhicollege/B.SC.CSIT-2081-3rdsem-React-Music_Player.git](https://github.com/Samriddhicollege/B.SC.CSIT-2081-3rdsem-React-Music_Player.git)
+- **Live URL:** [https://ojaswee-paudel.web.app/](https://ojaswee-paudel.web.app/)
 
 ---
 
-## 📜 License
+## Testing
+- Tested UI responsiveness on different screen sizes (mobile, tablet, desktop).
+- Verified audio playback stability and tracking synchronization.
+- Checked edge cases (adding duplicate songs, empty search results, seeking while paused).
 
-This project was developed as a B.Sc. CSIT 3rd Semester React coursework project for Samriddhi College.
+---
+
+## Challenges Faced
+> Example:
+- Difficulty in managing shared audio playing states across deeply nested components.
+- Ensuring the LocalStorage custom hook perfectly synchronized without causing infinite re-render loops.
+- Building a custom responsive progress bar slider purely with CSS and React events.
+
+---
+
+## Future Enhancements
+- Integrate a real backend database (like Firebase Firestore or PostgreSQL).
+- Add Spotify API integration to search real-world global catalogs.
+- Implement user authentication for multiple profiles.
+- Add advanced audio equalizers.
+
+---
+
+## Acknowledgement
+> I would like to thank my instructor **Mr. Dipak Shrestha** for guidance and support throughout this project.
+
+---
+
+## Declaration
+> I hereby declare that this project is my original work and has been completed as part of my academic submission.
